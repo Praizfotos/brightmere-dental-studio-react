@@ -70,7 +70,7 @@ export default function Home() {
               <div className="hero-actions">
                 <a className="btn btn-ink" href="#/book">Book an appointment
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
-                <a className="btn btn-ghost" href="tel:+442070123456">Call (020) 7012 3456</a>
+                <a className="btn btn-ghost" href="tel:+2349027657685">Call +234 902 765 7685</a>
               </div>
               <div className="proof">
                 <div className="avatars">
@@ -141,7 +141,7 @@ export default function Home() {
                 </div>
                 <div className="call-row">
                   <span className="rule"></span>
-                  <span><small>Book an appointment</small><a className="tel" href="tel:+442070123456">(020) 7012 3456</a></span>
+                  <span><small>Book an appointment</small><a className="tel" href="tel:+2349027657685">+234 902 765 7685</a></span>
                   <a className="btn btn-ink" href="#/book">Book online</a>
                 </div>
               </div>
@@ -225,7 +225,7 @@ export default function Home() {
             <div className="reveal">
               <span className="eyebrow">Questions</span>
               <h2 style={{ fontSize: 'clamp(2rem,4.2vw,3.3rem)', margin: '14px 0 18px' }}>Everything patients ask us</h2>
-              <p style={{ color: 'var(--mut)', maxWidth: '42ch', marginBottom: 24 }}>Can't find your answer? Call us on <a href="tel:+442070123456" style={{ fontWeight: 800, color: 'var(--terradeep)' }}>(020) 7012 3456</a> — a human picks up.</p>
+              <p style={{ color: 'var(--mut)', maxWidth: '42ch', marginBottom: 24 }}>Can't find your answer? Call us on <a href="tel:+2349027657685" style={{ fontWeight: 800, color: 'var(--terradeep)' }}>+234 902 765 7685</a> — a human picks up.</p>
               <a className="btn btn-ink" href="#/book">Book a visit</a>
             </div>
             <div className="reveal"><FaqList items={FAQS} /></div>

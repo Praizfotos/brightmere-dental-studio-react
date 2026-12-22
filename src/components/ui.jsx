@@ -65,7 +65,7 @@ export function SubHero({ route, theme, crumb, eyebrow, title, lede, img, alt, f
             <p className="lede">{lede}</p>
             <div className="hero-actions">
               <a className="btn btn-ink" href="#/book">Book an appointment</a>
-              <a className="btn btn-ghost" href="tel:+442070123456">Call (020) 7012 3456</a>
+              <a className="btn btn-ghost" href="tel:+2349027657685">Call +234 902 765 7685</a>
             </div>
             {facts ? (
               <div className="hero-facts" style={{ marginTop: 24 }}>
@@ -356,8 +356,8 @@ export function ContactSection({ moved }) {
           <div className="info-card reveal">
             <h3>Brightmere Dental Studio</h3>
             {line(<svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z" /><circle cx="12" cy="10" r="2.6" /></svg>, 'Address', '14 Brightmere Lane, London SW4 0BM')}
-            {line(<svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" /></svg>, 'Phone', <a href="tel:+442070123456">(020) 7012 3456</a>)}
-            {line(<svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 7l9 6 9-6" /></svg>, 'Email', <a href="mailto:hello@brightmere.dental">hello@brightmere.dental</a>)}
+            {line(<svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" /></svg>, 'Phone', <a href="tel:+2349027657685">+234 902 765 7685</a>)}
+            {line(<svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 7l9 6 9-6" /></svg>, 'Email', <a href="mailto:praizbusinesshub1@gmail.com">praizbusinesshub1@gmail.com</a>)}
             {line(<svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>, 'Opening hours', 'Mon–Wed & Fri 8:30–17:30 · Thu 8:30–20:00 · Sat 9:00–14:00')}
             {line(<svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" /></svg>, 'Emergencies', 'Same-day slots held daily — call from 8:30am')}
           </div>
@@ -450,7 +450,7 @@ export function Footer() {
         </div>
         <div className="foot-base">
           <span>© 2026 Brightmere Dental Studio. A concept portfolio project — sample clinic, dentists and appointments.</span>
-          <span>14 Brightmere Lane · (020) 7012 3456 · hello@brightmere.dental</span>
+          <span>14 Brightmere Lane · +234 902 765 7685 · praizbusinesshub1@gmail.com</span>
         </div>
       </div>
     </footer>

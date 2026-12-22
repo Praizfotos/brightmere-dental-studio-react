@@ -169,7 +169,7 @@ export function TreatmentPage() {
         <div className="reveal">
           <span className="eyebrow">Questions</span>
           <h2 style={{ fontSize: 'clamp(2rem,4vw,3rem)', margin: '14px 0 16px' }}>{t.name}, answered</h2>
-          <p style={{ color: 'var(--mut)', maxWidth: '42ch', marginBottom: 22 }}>More questions? Call <a href="tel:+442070123456" style={{ fontWeight: 800, color: 'var(--terradeep)' }}>(020) 7012 3456</a> — a human picks up.</p>
+          <p style={{ color: 'var(--mut)', maxWidth: '42ch', marginBottom: 22 }}>More questions? Call <a href="tel:+2349027657685" style={{ fontWeight: 800, color: 'var(--terradeep)' }}>+234 902 765 7685</a> — a human picks up.</p>
           <a className="btn btn-ink" href="#/faq">All FAQs</a>
         </div>
         <div className="reveal"><FaqList items={[...d.faqs, FAQS[1]]} /></div>
@@ -471,7 +471,7 @@ export function AboutPage() {
           <p>Every treatment plan is explained in plain language, priced before we begin, and paced around you. Nervous patients are our speciality, children are genuinely welcome, and the same familiar faces look after you visit after visit.</p>
           <div className="call-row">
             <span className="rule"></span>
-            <span><small>Book an appointment</small><a className="tel" href="tel:+442070123456">(020) 7012 3456</a></span>
+            <span><small>Book an appointment</small><a className="tel" href="tel:+2349027657685">+234 902 765 7685</a></span>
             <a className="btn btn-ink" href="#/book">Book online</a>
           </div>
         </div>
@@ -682,7 +682,7 @@ export function ContactPage() {
         </div>
       </div></section>
       <CtaBand title="In pain right now?"
-        text="Call (020) 7012 3456 from 8:30am — we hold same-day emergency slots every day we are open." />
+        text="Call +234 902 765 7685 from 8:30am — we hold same-day emergency slots every day we are open." />
     </div>
   );
 }
@@ -731,7 +731,7 @@ export function BookPage() {
         <div className="photo reveal"><img src={IMG.reception} alt="Brightmere Dental Studio reception" /></div>
       </div></section>
       <CtaBand title="Prefer to talk first?"
-        text="Call (020) 7012 3456 or send us a message — we reply within one working day." />
+        text="Call +234 902 765 7685 or send us a message — we reply within one working day." />
     </div>
   );
 }
@@ -748,7 +748,7 @@ export function FaqPage() {
         crumb={crumb(<a href="#/">Home</a>, 'FAQ')}
         eyebrow="Questions"
         title={<>Everything patients<br /><em>ask us.</em></>}
-        lede="Nervous patients, prices, emergencies, children, parking — the questions we hear every week, answered honestly. Anything else, call (020) 7012 3456."
+        lede="Nervous patients, prices, emergencies, children, parking — the questions we hear every week, answered honestly. Anything else, call +234 902 765 7685."
         img={IMG['smile-close']} alt="Patient talking with the Brightmere team"
         facts={['A human picks up', 'Replies within one working day']} />
       <section className="page-sec"><div className="wrap faq-grid">

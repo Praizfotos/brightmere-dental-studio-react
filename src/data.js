@@ -180,7 +180,7 @@ export const FAQS = [
  ],
  [
   "Do you offer same-day emergency appointments?",
-  "Yes. We hold emergency slots every day for pain, swelling, broken teeth and lost fillings. Call from 8:30am on (020) 7012 3456 and we'll see you the same day wherever possible."
+  "Yes. We hold emergency slots every day for pain, swelling, broken teeth and lost fillings. Call from 8:30am on +234 902 765 7685 and we'll see you the same day wherever possible."
  ],
  [
   "Can I reschedule or cancel online?",
